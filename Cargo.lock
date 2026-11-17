@@ -832,7 +832,7 @@ dependencies = [
 
 [[package]]
 name = "wasm4pm-compat"
-version = "26.10.12"
+version = "26.11.17"
 dependencies = [
  "blake3",
  "chrono",

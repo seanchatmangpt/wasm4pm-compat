@@ -5,7 +5,7 @@ defmodule Wasm4pmCompatAshTypes.MixProject do
     [
       app: :wasm4pm_compat_ash_types,
       description: "ggen-projected Elixir value carriers for wasm4pm-compat: dependency-free PlainTypes structs and Ash.Type.NewType-backed AshTypes projections of the public process-evidence surface.",
-      version: "26.10.12",
+      version: "26.11.17",
       elixir: "~> 1.17",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
