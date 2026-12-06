@@ -173,10 +173,6 @@ exclude = [
   # TS sidecar: own deps (specta) and release cadence — built standalone, not
   # as part of the core workspace.
   "wasm4pm-compat-ts",
-  # LSP: separate tool at its own version (26.6.23); its external `lsp-max`
-  # dependency currently fails a naive workspace build (E0432). It does not
-  # gate the core crate release — build it with -p wasm4pm-compat-lsp.
-  "wasm4pm-compat-lsp",
   # gymact sidecar: Rust projection of the GymAct public-semantic profile,
   # ggen-generated from a vendored copy of ~/gymact's ontology. Own lifecycle,
   # intended to move into its own repo later — built standalone with

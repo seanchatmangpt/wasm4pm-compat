@@ -1,5 +1,11 @@
 # wasm4pm-compat v26.10.12 — Process Intelligence Compatibility Core
 
+> **Deprecation & Migration Notice**: `wasm4pm-compat` is deprecated and has been split into the following components (source in `~/wasm4pm-compat` is preserved for reference):
+> - `~/wasm4pm-contracts`: `wasm4pm-contracts` — stable `#![no_std]` + `alloc`, sealed `Admission::new`, zero default `serde_json`
+> - `~/wasm4pm-typelaw`: `wasm4pm-typelaw` — nightly `#![feature]` compile-time typestates
+> - `~/construct8`: `c8-*` — standalone market-physics workspace
+> - `~/ggen/packs/wasm4pm-compat-pack`: WIT/ggen pack
+
 ![nightly-only](https://img.shields.io/badge/toolchain-nightly--only-orange)
 ![no-unsafe](https://img.shields.io/badge/unsafe-forbid%28unsafe__code%29-red)
 ![structure-only](https://img.shields.io/badge/scope-structure--only-blue)
